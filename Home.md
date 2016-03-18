@@ -11,7 +11,7 @@ git commit -m "First commit"
 
 # Remote
 git remote add origin https://github.com/kevinyip/mysite.git
-git remove -v
+git remote -v
 git pull origin master
 git push origin master
 
